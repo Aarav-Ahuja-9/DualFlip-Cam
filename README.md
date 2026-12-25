@@ -10,8 +10,6 @@
 
 Designed to run smoothly on single-ISP hardware (such as the **Realme 5i / Qualcomm Snapdragon 665, Android 10**), it enables seamless live switching between the rear and front cameras inside a single continuous `.mp4` recording—while automatically unlocking simultaneous **Dual View** (Corner PiP & 50/50 Split-Screen) on supported Android 11+ dual-ISP devices.
 
-> **Note:** This public repository hosts the project overview and official APK release for portfolio preview. Source code is kept private.
-
 ## Download Latest APK
 
 **[Download DualFlipCam v1.1.0 (3.97 MB)](https://github.com/Aarav-Ahuja-9/DualFlip-Cam/releases/latest/download/DualFlipCam-v1.1.0.apk)**
